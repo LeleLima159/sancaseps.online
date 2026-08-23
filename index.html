@@ -98,34 +98,38 @@
     }
 
     .video-container {
-  width: 100%;
-  max-width: 1000px;
-  margin: 0 auto;
-  background: #000;
-  border-radius: 24px;
-  overflow: hidden;
-  box-shadow: 0 25px 70px rgba(0,0,0,.35);
-}
+      width: 100%;
+      max-width: 1000px;
+      margin: 0 auto;
+      background: #000;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 25px 70px rgba(0,0,0,.35);
+    }
 
-.video-container vturb-smartplayer {
-  display: block;
-  width: 100%;
-  margin: 0 auto;
-}
+    .video-container vturb-smartplayer {
+      display: block;
+      width: 100%;
+      margin: 0 auto;
+    }
 
-/* VÍDEO OCUPANDO TODA A LARGURA NO CELULAR */
-@media (max-width: 767px) {
 
-  .video-container {
-    width: calc(100% + 40px);
-    max-width: none;
-    margin-left: -20px;
-    margin-right: -20px;
-    border-radius: 0;
-    box-shadow: none;
-  }
+    /* ====================================================== */
+    /* AJUSTES PARA CELULAR */
+    /* ====================================================== */
 
-}
+    @media (max-width: 767px) {
+
+      .video-container {
+        width: calc(100% + 40px);
+        max-width: none;
+        margin-left: -20px;
+        margin-right: -20px;
+        border-radius: 0;
+        box-shadow: none;
+      }
+
+    }
 
   </style>
 
@@ -141,7 +145,7 @@
 
   <header class="hero text-white min-h-screen">
 
-    <div class="max-w-6xl mx-auto px-5 py-12 md:py-20">
+    <div class="max-w-6xl mx-auto px-5 py-8 md:py-20">
 
 
       <!-- IDENTIFICAÇÃO -->
@@ -151,8 +155,8 @@
         <span
           class="inline-flex items-center gap-2
                  bg-yellow-400 text-gray-900
-                 font-bold px-5 py-2
-                 rounded-full text-sm shadow-lg"
+                 font-bold px-4 py-1.5
+                 rounded-full text-xs md:text-sm shadow-lg"
         >
           🏆 SANCAS DE EPS 2.0
         </span>
@@ -163,9 +167,9 @@
         <!-- ================================================== -->
 
         <h1
-          class="mt-7
-                 text-3xl
-                 sm:text-4xl
+          class="mt-4
+                 text-2xl
+                 sm:text-3xl
                  md:text-5xl
                  lg:text-6xl
                  font-extrabold
@@ -196,8 +200,8 @@
         <!-- ================================================== -->
 
         <p
-          class="mt-6
-                 text-lg
+          class="mt-4
+                 text-sm
                  md:text-xl
                  text-gray-200
                  max-w-3xl
@@ -218,12 +222,12 @@
       <!-- VTURB -->
       <!-- ================================================== -->
 
-      <div class="mt-10 md:mt-14">
+      <div class="mt-6 md:mt-14">
 
         <div class="video-container">
 
           <vturb-smartplayer
-            id="vid-6a86533771b068178c1b06a2"
+            id="vid-6a8ad04432362ea66cc2dc31"
             style="display: block; margin: 0 auto; width: 100%;"
           >
           </vturb-smartplayer>
@@ -237,9 +241,9 @@
       <!-- TEXTO ABAIXO DO VÍDEO -->
       <!-- ================================================== -->
 
-      <div class="text-center mt-7">
+      <div class="text-center mt-5">
 
-        <p class="text-gray-300 text-sm md:text-base">
+        <p class="text-gray-300 text-xs md:text-base">
 
           🎥 Assista à apresentação completa para conhecer o método.
 
@@ -349,14 +353,14 @@
 
 
   <!-- ====================================================== -->
-  <!-- SCRIPT VTURB -->
+  <!-- SCRIPT VTURB - NOVO VSL -->
   <!-- ====================================================== -->
 
   <script type="text/javascript">
 
     var s = document.createElement("script");
 
-    s.src = "https://scripts.converteai.net/90747d22-a096-4bab-8b67-6f5f559b6450/players/6a86533771b068178c1b06a2/v4/player.js";
+    s.src = "https://scripts.converteai.net/90747d22-a096-4bab-8b67-6f5f559b6450/players/6a8ad04432362ea66cc2dc31/v4/player.js";
 
     s.async = true;
 
