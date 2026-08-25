@@ -44,20 +44,7 @@ src="https://www.facebook.com/tr?id=595539792179362&ev=PageView&noscript=1"
 />
 </noscript>
 
-<!-- Valor do pedido (substitua dinamicamente) -->
-<div id="valorPedido" data-valor="97.00"></div> <!-- 299.90 é exemplo -->
 
-<!-- Evento Purchase -->
-<script>
-  // Pega o valor do pedido do HTML
-  var valorDoPedido = parseFloat(document.getElementById('valorPedido').dataset.valor);
-
-  // Envia evento Purchase com valor bruto e moeda
-  fbq('track', 'Purchase', {
-    value: valorDoPedido,
-    currency: 'BRL'
-  });
-</script>
 
 
 </head>
